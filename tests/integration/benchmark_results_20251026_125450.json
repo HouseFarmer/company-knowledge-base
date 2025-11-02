@@ -1,0 +1,52 @@
+[
+  {
+    "test_case": {
+      "name": "简单事实查询",
+      "question": "公司的成立时间是什么时候？"
+    },
+    "duration_ms": 3872,
+    "success": true,
+    "answer": "根据提供的上下文信息，无法确定公司的成立时间。上下文内容主要涉及公司的财务计划、成本预算、融资计划和经营现状等，但未包含关于公司成立时间的具体信息。因此，我无法准确回答您关于公司成立时间的问题。如果您有其他问题或需要更多信息，请告知。",
+    "retrieved_docs": 8
+  },
+  {
+    "test_case": {
+      "name": "复杂概念解释",
+      "question": "请解释一下什么是微服务架构？"
+    },
+    "duration_ms": 4951,
+    "success": true,
+    "answer": "根据提供的上下文信息，微服务架构这一概念并未在上下文中提及。因此，我无法准确引用相关上下文来解释微服务架构。微服务架构是一种设计软件应用程序的方法，其特点是将应用程序作为一套小型服务的方式进行构建，每个服务在其独立的进程中运行，并且与轻量级机制通信，通常是HTTP RESTful API。\n\n由于上下文信息主要集中在情感服务行业的战略规划和商业模式，而不涉及技术架构的讨论，所以我无法直接回答微服务架构的问题。建议查找相关技术文档或资料以获得对微服务架构的准确解释。",
+    "retrieved_docs": 8
+  },
+  {
+    "test_case": {
+      "name": "多步骤推理",
+      "question": "如果我们想要提高系统性能，应该采取哪些措施？"
+    },
+    "duration_ms": 15204,
+    "success": false,
+    "error": "answer generation failed: failed to generate answer: request failed: Post \"https://open.bigmodel.cn/api/paas/v4/chat/completions\": context deadline exceeded (Client.Timeout exceeded while awaiting headers)",
+    "retrieved_docs": 7
+  },
+  {
+    "test_case": {
+      "name": "具体数据查询",
+      "question": "去年的销售额是多少？"
+    },
+    "duration_ms": 3847,
+    "success": true,
+    "answer": "根据提供的上下文信息，去年（即第二年）的销售额为800万元。这个数据来源于上下文片段5和6，其中提到“第二年：随着用户数量增长和服务内容拓展，线上课程销售预计收入250万元，咨询服务收入200万元，线下活动收入150万元，会员订阅收入80万元，广告与合作收入120万元，总收入800万元。”",
+    "retrieved_docs": 8
+  },
+  {
+    "test_case": {
+      "name": "比较分析",
+      "question": "产品A和产品B的主要区别是什么？"
+    },
+    "duration_ms": 3543,
+    "success": true,
+    "answer": "根据提供的上下文信息，无法直接回答产品A和产品B的主要区别是什么，因为上下文中并没有提及产品A和产品B的相关信息。上下文主要描述了一个企业项目的四个发展阶段以及会员订阅制度的内容。为了准确回答您关于产品A和产品B区别的问题，我需要更多关于这两个产品的具体信息。如果您能提供更多相关上下文，我将很乐意帮助您解答。",
+    "retrieved_docs": 6
+  }
+]
